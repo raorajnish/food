@@ -1,4 +1,4 @@
-# Hi, I’m Saiprasad Jamdar 👋
+# Hi, I’m Rajnish Rao 👋
 
 **Researcher x Engineer**  
 📍 Kalyan, Maharashtra, India  
